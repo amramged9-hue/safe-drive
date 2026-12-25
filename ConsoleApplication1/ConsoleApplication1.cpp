@@ -1,6 +1,7 @@
 
 #include <iostream>
 #include <cmath>
+#include <string>
 using namespace std;
 struct hevyequipment {
     short int vehicleL_weigt;
@@ -19,6 +20,7 @@ struct hevycar{
     string Driversmate_Name;
     float Driver_salary;
     bool Gps;
+    int car_whieght;
 };
 struct ordinarycar {
     string forwhat;
