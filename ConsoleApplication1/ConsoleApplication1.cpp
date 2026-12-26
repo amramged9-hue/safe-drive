@@ -3,11 +3,23 @@
 #include <cmath>
 #include <string>
 using namespace std;
+struct main_neaded 
+{
+//المطلبات المشتركة
+};
+struct matrial_handling 
+{
+    //معدات المناولة والمخازن
+};
+struct earthmoving_equpment 
+{
+    //معدات تحريك التربة والحفر 
+};
 struct hevyequipment {
     short int vehicleL_weigt;
     enum operating_system{Automatic=1,Manual=2};
     operating_system operator_type;
-    enum power_sorce{Diesel=1,Electric=2,Hydrolic=3};
+    enum power_sorce{Diesel=1, Electric = 2, Hydrolic = 3 };
     power_sorce carfood;
     string speciliced_license;
     bool OSHA;
@@ -41,7 +53,12 @@ struct traks {
     hevycar truck;
     hevyequipment::power_sorce h;
 };
+
 int main()
 {
+
+
+
+
 
 }
