@@ -3,10 +3,18 @@
 #include <cmath>
 #include <string>
 using namespace std;
-struct main_neaded 
+struct main_neaded
 {
-//المطلبات المشتركة
+    int age;
+    string driver_lesanse;
+    string name;
+    string health_state;
+    enum gender{male, female};
+    gender m;
+    enum power_source{Diesel,electric,hydrolic };
+    power_source h;
 };
+// المطلبات المشتركة
 struct matrial_handling 
 {
     //معدات المناولة والمخازن
